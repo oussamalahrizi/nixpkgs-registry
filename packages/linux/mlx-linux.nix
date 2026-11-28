@@ -1,6 +1,6 @@
 {
   stdenv,
-  # fetchurl,
+  fetchurl,
   libx11,
   libxext,
 }:
@@ -10,11 +10,10 @@
 stdenv.mkDerivation {
   pname = "mlx-linux";
   version = "1.0";
-  # src = fetchurl {
-  #   url = "https://github.com/oussamalahrizi/nixpkgs-registry/releases/download/mlx-v1/mlx-linux.tgz";
-  #   sha256 = "95390cf53bec8947c8f8017236684f36dca416b48c7e512fea35e386322b3819";
-  # };
-  src = ./mlx-linux.tgz;
+  src = fetchurl {
+    url = "https://github.com/oussamalahrizi/nixpkgs-registry/releases/download/mlx-v1/mlx-linux.tgz";
+    sha256 = "94a79e7cf788ad8e196d899ba6516cab2e6675d3d586e62e77715cbec4b10c4e";
+  };
   buildInputs = [
     libx11
     libxext
