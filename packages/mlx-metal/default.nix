@@ -22,7 +22,6 @@ stdenv.mkDerivation {
   installFlags = [ "OUTPUT=$(out)" ];
   # makeFlags passes arguments to make during both the build and install phases
   makeFlags = [
-    "OPTI=-target ${stdenv.hostPlatform.darwinArch}-apple-macosx${stdenv.hostPlatform.darwinMinVersion}
- "
+    "OPTI=-target ${stdenv.hostPlatform.darwinArch}-apple-macosx${stdenv.hostPlatform.darwinMinVersion}"
   ];
 }
